@@ -1,0 +1,15 @@
+{
+  "session_timestamp": "2025-10-29T02:27:05.793993",
+  "total_urls": 5,
+  "successful": 5,
+  "failed": 0,
+  "urls_processed": [
+    "https://kevurugames.com/",
+    "https://stepico.com/services/",
+    "https://unity.com/",
+    "https://builtin.com/articles/gaming-companies",
+    "https://www.virtuosgames.com/"
+  ],
+  "industry": "Video Game Development",
+  "my_url": "https://www.juegostudio.com/"
+}
